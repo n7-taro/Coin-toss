@@ -21,5 +21,11 @@ public class Cointoss {
         }
 
         System.out.println("Heads: " + headsCount + ", Tails: " + tailsCount);
+
+        if (headsCount > tailsCount) {
+            System.out.println("You won");
+        } else {
+            System.out.println("You lost");
+        }
     }
 }
